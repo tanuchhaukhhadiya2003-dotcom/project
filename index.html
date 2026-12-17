@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Timeless Wonders</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="loader" id="loader">
+  <div>
+    <div class="loader-ring"></div>
+    <div class="loader-text"><span>TIMELESS</span> WONDERS</div>
+    <p>Preparing a journey through history...</p>
+  </div>
+</div>
+
+<header class="top">
+  <div class="logo-wrap">
+    <div class="logo-icon"><span>🏛️</span></div>
+    <div class="logo">TIMELESS<span>WONDERS</span></div>
+  </div>
+
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search Taj Mahal, Great Wall, Colosseum...">
+    <button id="searchBtn">Search</button>
+  </div>
+
+  <nav class="tabs" id="tabs"></nav>
+</header>
+
+<section class="hero" id="hero">
+  <img id="heroImg" alt="">
+  <div class="hero-shade"></div>
+
+  <div class="hero-text pop-in">
+    <p class="kicker" id="heroKicker"></p>
+    <h1 id="heroTitle"></h1>
+    <p class="hero-desc" id="heroDesc"></p>
+
+    <div class="hero-stats">
+      <div><span id="statUnesco">0</span><small>UNESCO Sites</small></div>
+      <div><span id="statFamous">0</span><small>Iconic Places</small></div>
+      <div><span id="statStories">0</span><small>Stories To Explore</small></div>
+    </div>
+
+    <a class="hero-btn" href="#unescoSection">Begin the journey</a>
+  </div>
+
+  <div class="scroll-hint">Scroll</div>
+</section>
+
+<main class="wrap">
+
+  <section id="favouritesSection" class="hidden">
+    <div class="section-head pop-in">
+      <span class="eyebrow">Your collection</span>
+      <h2>Favourite <em>Wonders</em></h2>
+      <p>Places you saved while exploring the world.</p>
+    </div>
+    <div class="grid" id="favouritesGrid"></div>
+  </section>
+
+  <section id="unescoSection">
+    <div class="section-head pop-in">
+      <span class="eyebrow">Protected by UNESCO</span>
+      <h2>World Heritage<br><em>Masterpieces</em></h2>
+      <p>These places preserve the memory of human belief, power, art and survival.</p>
+    </div>
+    <div class="grid" id="unescoGrid"></div>
+  </section>
+
+  <section>
+    <div class="section-head pop-in">
+      <span class="eyebrow">Beyond the guidebook</span>
+      <h2>Famous Places,<br><em>Unforgettable Stories</em></h2>
+      <p>These landmarks shape the identity of a city and make history visible.</p>
+    </div>
+    <div class="grid" id="famousGrid"></div>
+  </section>
+
+  <section id="contactSection" class="contact-section">
+    <div class="section-head pop-in">
+      <span class="eyebrow">Support & Feedback</span>
+      <h2>Complaints,<br><em>Questions & Contact</em></h2>
+      <p>
+       If you found any issue on this website, noticed incorrect information about a monument,
+  or have a suggestion, please send us a message below.
+      </p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-card pop-left">
+        <h3>Send a Complaint</h3>
+        <p>We will review your message within 24–48 hours.</p>
+
+        <form id="complaintForm">
+          <div class="form-row">
+            <input type="text" id="cName" placeholder="Your name" required>
+            <input type="email" id="cEmail" placeholder="Your email" required>
+          </div>
+
+          <input type="text" id="cSubject" placeholder="Complaint subject" required>
+
+          <textarea id="cMessage" placeholder="Write your complaint, question or suggestion..." required></textarea>
+ 
+          <button type="submit" class="send-btn">Send Message</button>
+          <p class="form-msg" id="formMsg"></p>
+        </form>
+      </div>
+
+      <div class="contact-info pop-right">
+        <div class="info-box">
+          <h4>Email</h4>
+          <p><a href="mailto:support@timelesswonders.com">support@timelesswonders.com</a></p>
+        </div>
+
+        <div class="info-box">
+          <h4>Phone</h4>
+          <p><a href="tel:+911234567890">+91 12345 67890</a></p>
+        </div>
+
+        <div class="info-box">
+          <h4>Office Hours</h4>
+          <p>Monday to Saturday<br>10:00 AM – 6:00 PM</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div class="modal hidden" id="modal">
+  <div class="box">
+    <button class="close" id="closeBtn">×</button>
+
+    <div class="m-hero">
+      <img id="mImg" alt="">
+      <div class="m-title">
+        <span class="pill" id="mPill"></span>
+        <h2 id="mTitle"></h2>
+        <p id="mPlace"></p>
+      </div>
+    </div>
+
+    <div class="m-body">
+      <p id="mStory"></p>
+
+      <div class="three">
+        <div class="note"><h3>Visual Beauty</h3><p id="mBeauty"></p></div>
+        <div class="note"><h3>Historical Importance</h3><p id="mUnique"></p></div>
+        <div class="note"><h3>Cultural Detail</h3><p id="mCulture"></p></div>
+      </div>
+
+      <div class="gallery" id="gallery"></div>
+      <p class="gal-msg" id="galMsg"></p>
+    </div>
+
+    <div class="m-nav">
+      <button id="prevBtn">← Previous</button>
+      <button id="nextBtn">Next →</button>
+    </div>
+  </div>
+</div>
+
+<div class="lightbox hidden" id="lightbox">
+  <img id="lbImg" alt="">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
